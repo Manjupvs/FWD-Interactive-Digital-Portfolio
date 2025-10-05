@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Interactive Digital Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Dev Portfolio</div>
+        <nav>
+            <a href="#about" class="nav-link">About Me</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about" class="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm <span class="highlight"> MANJU PS</span></h1>
+            <p>A Frontend Developer passionate about building dynamic and visually appealing web experiences.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+        <h2>My Skills</h2>
+        <div class="skills-container" id="skills-container">
+            </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid" id="projects-grid">
+            </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <h2>Get In Touch</h2>
+        <p>I'm always open to new opportunities and collaborations.</p>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="4" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
